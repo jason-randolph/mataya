@@ -1,0 +1,18 @@
+{
+  "name": "mataya-the-explorer",
+  "version": "1.0.0",
+  "description": "Mataya The Explorer - A dino dodge adventure for kids",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && npx gh-pages -d dist"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "vite": "^5.4.2"
+  }
+}
